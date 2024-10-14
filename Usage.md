@@ -1,27 +1,24 @@
-To guide users how to use the Cloud Fog Service Broker, we provide a walkthrough. This tutorial demonstrates the process of evaluating 10 available resources based on the criteria Number of CPU Cores, Memory Size and Reputation.
+
+To guide users how to use the Cloud Fog Service Broker, we provide a walk-through. This tutorial demonstrates the process of evaluating 10 available resources based on the criteria Number of CPU Cores, Memory Size and Reputation.
 
 The following steps are covered:
 
+1) Set Evaluation Criteria: The user selects the criteria for evaluating the resources.
+![Criteria selection for resource evaluation]( https://drive.google.com/file/d/11kOdWBsSVevU_LwDmU-oFuYxanHZM6cm/view?usp=sharing)
 
-Set Evaluation Criteria: The user selects the criteria for evaluating the resources.
-![Criteria selection for resource evaluation](https://drive.google.com/file/d/11kOdWBsSVevU_LwDmU-oFuYxanHZM6cm/view?usp=drive_link)
-
-Fetch Available Resources: The Cloud Fog Service Broker fetches available resources from the cloud continuum for evaluation.
-
-![Fetch Available Resources](https://github.com/gregkoron/CloudFogServiceBroker/blob/demo_for_review/Available%20resources%20fetched%20for%20evaluation.jpg)
-
-![](https://imuresearch.sharepoint.com/:i:/s/Projects/EZxq4UiMkA9Hs9cMom2g7ioBLrCU9PqsU47tfKlP5si5ig?e=cSVRu9)
+2) Fetch Available Resources: The Cloud Fog Service Broker fetches available resources from the cloud continuum for evaluation.
+![Fetch Available Resources](https://drive.google.com/file/d/11cFDMJdG99NbsR48wftk6Xmy_FGr2ACb/view?usp=sharing)
 
 
-Provide Preferences: The user can declare preferences, such as assigning higher importance to certain criteria (e.g., preferring more CPU cores over memory size).
+3) Provide Preferences: The user can declare preferences, such as assigning higher importance to certain criteria (e.g., preferring more CPU cores over memory size).
 Figure 3: User preference input interface.
 
 
-Evaluate Resources: Using DEA and MOP models, the resources are evaluated and ranked based on the selected criteria.
+4) Evaluate Resources: Using DEA and MOP models, the resources are evaluated and ranked based on the selected criteria.
 
 Figure 4: Performance evaluation of resources.
 
 
-View Results: The results of the evaluation are displayed, showing the performance scores and rankings for the available resources.
+5) View Results: The results of the evaluation are displayed, showing the performance scores and rankings for the available resources.
 
 Figure 5: Performance scores and rankings for evaluated resources.
