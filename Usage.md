@@ -4,7 +4,7 @@ The following steps are covered:
 
 
 Set Evaluation Criteria: The user selects the criteria for evaluating the resources.
-![Criteria selection for resource evaluation](https://github.com/eu-nebulous/cloud-fog-service-broker/blob/Figures/Criteria%20selection%20for%20resource%20evaluation.jpg)
+![Criteria selection for resource evaluation](https://drive.google.com/file/d/11kOdWBsSVevU_LwDmU-oFuYxanHZM6cm/view?usp=sharing)
 
 Fetch Available Resources: The Cloud Fog Service Broker fetches available resources from the cloud continuum for evaluation.
 
