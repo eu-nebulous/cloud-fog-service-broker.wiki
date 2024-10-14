@@ -10,7 +10,7 @@ Fetch Available Resources: The Cloud Fog Service Broker fetches available resour
 
 ![Fetch Available Resources](https://github.com/gregkoron/CloudFogServiceBroker/blob/demo_for_review/Available%20resources%20fetched%20for%20evaluation.jpg)
 
-![](https://github.com/eu-nebulous/cloud-fog-service-broker/blob/Figures/Criteria%20selection%20for%20resource%20evaluation.jpg)
+![](https://imuresearch.sharepoint.com/:i:/s/Projects/EZxq4UiMkA9Hs9cMom2g7ioBLrCU9PqsU47tfKlP5si5ig?e=cSVRu9)
 
 
 Provide Preferences: The user can declare preferences, such as assigning higher importance to certain criteria (e.g., preferring more CPU cores over memory size).
