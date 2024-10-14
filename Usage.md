@@ -4,11 +4,11 @@ The following steps are covered:
 
 
 Set Evaluation Criteria: The user selects the criteria for evaluating the resources.
-![Criteria selection for resource evaluation](https://github.com/user-attachments/assets/39305e7e-72ae-412f-9387-3b454d9a8bb4)
+`![Criteria selection for resource evaluation](https://github.com/gregkoron/CloudFogServiceBroker/blob/demo_for_review/Criteria%20selection%20for%20resource%20evaluation.jpg)`
 
 Fetch Available Resources: The Cloud Fog Service Broker fetches available resources from the cloud continuum for evaluation.
 
-![](https://github.com/gregkoron/CloudFogServiceBroker/blob/demo_for_review/Available%20resources%20fetched%20for%20evaluation.jpg)
+![Fetch Available Resources](https://github.com/gregkoron/CloudFogServiceBroker/blob/demo_for_review/Available%20resources%20fetched%20for%20evaluation.jpg)
 
 
 Provide Preferences: The user can declare preferences, such as assigning higher importance to certain criteria (e.g., preferring more CPU cores over memory size).
