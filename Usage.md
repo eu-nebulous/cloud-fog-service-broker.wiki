@@ -8,8 +8,7 @@ Set Evaluation Criteria: The user selects the criteria for evaluating the resour
 
 Fetch Available Resources: The Cloud Fog Service Broker fetches available resources from the cloud continuum for evaluation.
 
-![Available resources fetched for evaluation](https://github.com/user-attachments/assets/d4bc8572-ce82-4ea2-9dc6-47394f334a7b)
-
+![Available resources fetched for evaluation](https://github.com/gregkoron/CloudFogServiceBroker/blob/demo_for_review/Available%20resources%20fetched%20for%20evaluation.jpg)
 
 
 Provide Preferences: The user can declare preferences, such as assigning higher importance to certain criteria (e.g., preferring more CPU cores over memory size).
